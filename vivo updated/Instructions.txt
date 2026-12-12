@@ -1,0 +1,14 @@
+VivoSports manual widget
+
+1. Back up the current Blogger theme and GitHub files.
+2. In thwxhx/widget publish widget.html and style.css at the repository root.
+3. In thwxhx/obfjava publish test.js at the repository root.
+4. Once both GitHub Pages deployments finish, import blogger-theme.xml into Blogger.
+5. For each new match, duplicate one article in widget.html. Change its unique ID, teams, logos, sport (football or cricket), competition, round, kickoff, end and HTTPS post link. Enter India timestamps like 2026-12-12T02:48:00+05:30. Use &amp; for an ampersand in an HTML attribute.
+6. Leave data-status empty for automatic scheduled/live/finished timing. Enter Half Time for a manual break and clear it to resume. The post link closes 20 minutes after data-end. Update data-end if a match runs late. This disables the card link on the site; the original Blogger post remains accessible.
+
+The ten original fixtures are included. Verify the Liverpool match link before publishing. The local demo fixtures are excluded. Existing cards outside Yesterday/Today/Tomorrow are hidden.
+
+Local preview: extract the ZIP, open a terminal in its folder and run python -m http.server 8080 --bind 127.0.0.1 then visit http://127.0.0.1:8080/index.html. For this local preview keep all files together. index.html is optional for Blogger.
+
+This edition uses static files. There is no admin login, database, API key or live status provider. The JavaScript is supplied as readable source.
