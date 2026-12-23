@@ -122,6 +122,12 @@
             if (typeof Plyr === 'undefined') return;
 
             const player = new Plyr(video, {
+                fullscreen: {
+                    enabled: true,
+                    fallback: true,
+                    // Use Apple's video fullscreen on iPhone instead of expanding only the iframe.
+                    iosNative: true,
+                },
                 controls: [
                     'play-large',
                     'play',
